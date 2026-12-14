@@ -1,17 +1,77 @@
-# Project_Chophor-Khuap-Ohm
+<div align="center">
 
-> รายชื่อสมาชิกและข้อมูลผู้จัดทำโปรเจกต์ `Project_Chophor-Khuap-Ohm`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Chophor-Khuap-Ohm&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Project%20Team&descAlignY=58" width="100%">
+
+<img src="https://readme-typing-svg.demolab.com?font=Kanit&weight=600&size=22&pause=1200&color=8250DF&center=true&vCenter=true&width=520&lines=รายชื่อสมาชิกและผู้จัดทำโปรเจกต์;ทีมงาน+7+คน+พร้อมลุย+🚀;ขอบคุณที่แวะมาดูนะ+💜" alt="Typing SVG">
+
+<br>
+
+![Members](https://img.shields.io/badge/Members-7-8250df?style=for-the-badge&logo=github&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In%20Progress-2da44e?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/USERNAME/Project_Chophor-Khuap-Ohm?style=for-the-badge&color=f5c542)
+
+</div>
 
 ---
 
-## 👥 Member
+## 👥 Team Members
 
-| รูปภาพ | ชื่อ - นามสกุล | รหัสนักศึกษา |
-| :---: | :--- | :---: |
-| <img src="111.webp" width="85"> | **นายศุทธวีร์ ยืนสุข** | `683020058-1` |
-| <img src="images/member2.jpg" width="85"> | **นางสาวกัลยรัตน์ อุปมัย** | `683020237-1` |
-| <img src="images/member3.jpg" width="85"> | **นายธีร์กวิน สุทธวงค์** | `683020248-6` |
-| <img src="images/member4.jpg" width="85"> | **นางสาวพิมพ์วลัญช์ นิลดวง** | `683020256-7` |
-| <img src="images/member5.jpg" width="85"> | **นายพีรพัฒน์ ฤทธิ์สยาม** | `683020257-5` |
-| <img src="images/member6.jpg" width="85"> | **นายชัยวัฒน์ นนทมาตร** | `683020568-8` |
-| <img src="images/member7.jpg" width="85"> | **นายภูผา บุญเคน** | `683020591-3` |
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=683020058-1" width="100"><br>
+      <b>นายศุทธวีร์ ยืนสุข</b><br>
+      <code>683020058-1</code><br>
+      <a href="https://github.com/USERNAME1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=683020237-1" width="100"><br>
+      <b>นางสาวกัลยรัตน์ อุปมัย</b><br>
+      <code>683020237-1</code><br>
+      <a href="https://github.com/USERNAME2"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=683020248-6" width="100"><br>
+      <b>นายธีร์กวิน สุทธวงค์</b><br>
+      <code>683020248-6</code><br>
+      <a href="https://github.com/USERNAME3"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=683020256-7" width="100"><br>
+      <b>นางสาวพิมพ์วลัญช์ นิลดวง</b><br>
+      <code>683020256-7</code><br>
+      <a href="https://github.com/USERNAME4"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=683020257-5" width="100"><br>
+      <b>นายพีรพัฒน์ ฤทธิ์สยาม</b><br>
+      <code>683020257-5</code><br>
+      <a href="https://github.com/USERNAME5"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=683020568-8" width="100"><br>
+      <b>นายชัยวัฒน์ นนทมาตร</b><br>
+      <code>683020568-8</code><br>
+      <a href="https://github.com/USERNAME6"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+    </td>
+    <td align="center" width="25%">
+      <img src="https://api.dicebear.com/9.x/adventurer/svg?seed=683020591-3" width="100"><br>
+      <b>นายภูผา บุญเคน</b><br>
+      <code>683020591-3</code><br>
+      <a href="https://github.com/USERNAME7"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+    </td>
+    <td width="25%"></td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+⭐ ถ้าชอบโปรเจกต์นี้ อย่าลืมกด Star ให้ทีมด้วยนะ ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%">
+
+</div>
