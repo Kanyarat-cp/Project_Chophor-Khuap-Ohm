@@ -18,25 +18,25 @@
 <table align="center">
   <tr>
     <td align="center" width="220">
-      <img src="" width="" height=""><br>
+      <img src="images/member1.png" height="260"><br>
       <b>นายศุทธวีร์&nbsp;ยืนสุข</b><br>
       <code>683020058-1</code><br>
       <a href="https://github.com/USERNAME1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="images/member2.png" width="110" height="110"><br>
+      <img src="images/member2.png" height="260"><br>
       <b>นางสาวกัลยรัตน์&nbsp;อุปมัย</b><br>
       <code>683020237-1</code><br>
       <a href="https://github.com/USERNAME2"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="images/member3.png" width="110" height="110"><br>
+      <img src="images/member3.png" height="260"><br>
       <b>นายธีร์กวิน&nbsp;สุทธวงค์</b><br>
       <code>683020248-6</code><br>
       <a href="https://github.com/USERNAME3"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="images/member4.png" width="" height=""><br>
+      <img src="images/member4.png" height="260"><br>
       <b>นางสาวพิมพ์วลัญช์&nbsp;นิลดวง</b><br>
       <code>683020256-7</code><br>
       <a href="https://github.com/USERNAME4"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
@@ -44,19 +44,19 @@
   </tr>
   <tr>
     <td align="center" width="220">
-      <img src="images/member5.png" width="110" height="110"><br>
+      <img src="22.png" height="260"><br>
       <b>นายพีรพัฒน์&nbsp;ฤทธิ์สยาม</b><br>
       <code>683020257-5</code><br>
       <a href="https://github.com/USERNAME5"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="images/member6.png" width="110" height="110"><br>
+      <img src="images/member6.png" height="260"><br>
       <b>นายชัยวัฒน์&nbsp;นนทมาตร</b><br>
       <code>683020568-8</code><br>
       <a href="https://github.com/USERNAME6"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="image.png" width="" height=""><br>
+      <img src="image.png" height="260"><br>
       <b>นายภูผา&nbsp;บุญเคน</b><br>
       <code>683020591-3</code><br>
       <a href="https://github.com/USERNAME7"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
