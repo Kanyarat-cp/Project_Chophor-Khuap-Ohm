@@ -18,7 +18,7 @@
 <table align="center">
   <tr>
     <td align="center" width="220">
-      <img src="image.png" width="" height=""><br>
+      <img src="" width="" height=""><br>
       <b>นายศุทธวีร์&nbsp;ยืนสุข</b><br>
       <code>683020058-1</code><br>
       <a href="https://github.com/USERNAME1"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
@@ -36,7 +36,7 @@
       <a href="https://github.com/USERNAME3"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="images/member4.png" width="110" height="110"><br>
+      <img src="images/member4.png" width="" height=""><br>
       <b>นางสาวพิมพ์วลัญช์&nbsp;นิลดวง</b><br>
       <code>683020256-7</code><br>
       <a href="https://github.com/USERNAME4"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
@@ -56,7 +56,7 @@
       <a href="https://github.com/USERNAME6"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="images/member7.png" width="110" height="110"><br>
+      <img src="image.png" width="" height=""><br>
       <b>นายภูผา&nbsp;บุญเคน</b><br>
       <code>683020591-3</code><br>
       <a href="https://github.com/USERNAME7"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
