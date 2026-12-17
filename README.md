@@ -44,7 +44,7 @@
   </tr>
   <tr>
     <td align="center" width="220">
-      <img src="22.png" height="260"><br>
+      <img src="image/22.png" height="260"><br>
       <b>นายพีรพัฒน์&nbsp;ฤทธิ์สยาม</b><br>
       <code>683020257-5</code><br>
       <a href="https://github.com/USERNAME5"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
@@ -56,7 +56,7 @@
       <a href="https://github.com/USERNAME6"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td align="center" width="220">
-      <img src="image.png" height="260"><br>
+      <img src="image/image.png" height="260"><br>
       <b>นายภูผา&nbsp;บุญเคน</b><br>
       <code>683020591-3</code><br>
       <a href="https://github.com/phupha007-1/data_extract.git"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
