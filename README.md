@@ -59,7 +59,7 @@
       <img src="image.png" height="260"><br>
       <b>นายภูผา&nbsp;บุญเคน</b><br>
       <code>683020591-3</code><br>
-      <a href="https://github.com/USERNAME7"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
+      <a href="https://github.com/phupha007-1/data_extract.git"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"></a>
     </td>
     <td width="220"></td>
   </tr>
