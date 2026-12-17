@@ -6,8 +6,8 @@
 
 <br><br>
 
-[![Members](https://img.shields.io/badge/Members-7-8250df?style=for-the-badge&logo=github&logoColor=white)](#-team-members)
-![Status](https://img.shields.io/badge/Status-In%20Progress-2da44e?style=for-the-badge)
+[![Members](https://img.shields.io/badge/Members-7-8250df?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kanyarat-cp/Project_Chophor-Khuap-Ohm/graphs/contributors)
+[![Status](https://img.shields.io/badge/Status-In%20Progress-2da44e?style=for-the-badge)](https://github.com/Kanyarat-cp/Project_Chophor-Khuap-Ohm/issues)
 
 </div>
 
